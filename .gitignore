@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[oc]
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+code/hours.png
+.DS_Store
