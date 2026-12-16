@@ -3161,16 +3161,18 @@ And three habits that will compound for years: **read good code** (the standard 
 
 ## Appendix B: The "Pro Enough" Glossary
 
-### A
+### Symbols
 - **`__init__`:** The method that sets up a new object of a class; `self` is the object being created.
 - **`__init__.py`:** The file that marks a folder as a regular package and runs when the package is first imported.
 - **`__main__` / `__name__`:** Every module's `__name__` is its import name, or `"__main__"` when run directly; `__main__.py` lets `python -m package` work.
+
+### A
 - **API (Application Programming Interface):** The functions, classes or HTTP endpoints a library or service offers to other code.
 - **argparse:** The standard-library module for command-line arguments, options and `--help`.
-- **asyncio:** The standard-library framework for concurrent I/O with `async def` and `await` on a single thread.
 - **ast.literal_eval:** Safely evaluates a string containing only Python literals (numbers, strings, lists, dicts...), never code.
-- **Atomic write:** Writing to a temporary file then renaming it over the original, so readers never see a half-written file.
 - **Astral:** The company behind uv, ruff and ty, acquired by OpenAI in 2026; the tools remain open source.
+- **asyncio:** The standard-library framework for concurrent I/O with `async def` and `await` on a single thread.
+- **Atomic write:** Writing to a temporary file then renaming it over the original, so readers never see a half-written file.
 - **Attribute:** A named value attached to an object, accessed with a dot: `acct.balance`.
 
 ### B
@@ -3196,11 +3198,11 @@ And three habits that will compound for years: **read good code** (the standard 
 - **Copy-on-Write (CoW):** pandas 3.0's always-on behavior where derived DataFrames act as independent copies.
 - **Counter:** A `collections` dict subclass for counting things, with `most_common()`.
 - **Coverage:** The share of code lines executed by tests; measured with pytest-cov / coverage.py.
-- **cProfile:** The standard-library deterministic profiler that times every function call.
-- **cron:** The classic Unix scheduler for running commands at set times.
-- **CPython:** The reference implementation of Python, written in C, from python.org.
-- **CSV (Comma-Separated Values):** A plain-text table format; read with the `csv` module.
 - **cp1252 (Windows-1252):** A legacy Western-European text encoding common in old Windows files and exports.
+- **cProfile:** The standard-library deterministic profiler that times every function call.
+- **CPython:** The reference implementation of Python, written in C, from python.org.
+- **cron:** The classic Unix scheduler for running commands at set times.
+- **CSV (Comma-Separated Values):** A plain-text table format; read with the `csv` module.
 - **CUDA:** NVIDIA's platform for running computations on GPUs, used under the hood by ML libraries.
 - **CWI (Centrum Wiskunde & Informatica):** The Dutch research institute where Guido van Rossum created Python.
 - **Cython:** A language and compiler for writing C extensions for Python with Python-like syntax.
@@ -3215,8 +3217,8 @@ And three habits that will compound for years: **read good code** (the standard 
 - **Dependency group:** A named set of extra dependencies in `pyproject.toml`, such as `dev`, not installed for end users.
 - **deque:** A `collections` double-ended queue; with `maxlen` it keeps only the latest items.
 - **dict:** Python's built-in key-to-value mapping; insertion-ordered and fast to look up.
-- **Docstring:** A string literal right after a `def` or `class` that documents it; shown by `help()`.
 - **Docker / container:** A packaged, isolated runtime environment for shipping an application with its dependencies.
+- **Docstring:** A string literal right after a `def` or `class` that documents it; shown by `help()`.
 - **Duck typing:** Using an object by what it can do (its methods) rather than its declared class.
 - **Dunder method:** A "double underscore" method like `__repr__` or `__len__` that hooks into Python syntax.
 - **Dynamic typing:** Types belong to objects, not names; a name can refer to any type over time.
@@ -3234,7 +3236,6 @@ And three habits that will compound for years: **read good code** (the standard 
 - **Externally managed environment:** A Python installation that refuses `pip install` (PEP 668) because a package manager owns it.
 
 ### F
-- **f-string:** A string literal prefixed with `f` that evaluates `{expressions}` and applies format specs.
 - **FastAPI / Django / Flask:** Popular Python web frameworks.
 - **Fixture:** In pytest, a function that provides setup (and teardown) to tests that name it as a parameter.
 - **float:** A 64-bit IEEE 754 binary floating-point number; not exact for decimals like 0.1.
@@ -3244,6 +3245,7 @@ And three habits that will compound for years: **read good code** (the standard 
 - **Free-threaded build:** An optional CPython build without the GIL (`python3.15t`), officially supported since 3.14.
 - **frozendict:** An immutable, hashable dict built into Python 3.15.
 - **frozenset:** An immutable, hashable set.
+- **f-string:** A string literal prefixed with `f` that evaluates `{expressions}` and applies format specs.
 - **functools:** Standard-library tools for functions: `cache`, `lru_cache`, `partial`, `reduce`, `wraps`.
 
 ### G
@@ -3257,25 +3259,25 @@ And three habits that will compound for years: **read good code** (the standard 
 - **hashlib:** Standard-library cryptographic hashes such as SHA-256.
 - **Hatchling:** A popular build backend for Python packages.
 - **Homebrew:** A package manager for macOS and Linux (`brew`).
-- **HTTP/2:** A newer, more efficient version of the HTTP protocol; supported by httpx.
 - **HTTP (Hypertext Transfer Protocol):** The request/response protocol of the web; status codes like 200, 404 and 500.
+- **HTTP/2:** A newer, more efficient version of the HTTP protocol; supported by httpx.
 - **http.server:** A standard-library basic web server; `python -m http.server` serves the current folder.
 - **httpx:** A third-party HTTP client with a requests-like API plus async and HTTP/2.
 
 ### I
 - **IDE (Integrated Development Environment):** An editor with debugging, refactoring and project tools, such as PyCharm.
+- **IEEE 754:** The international standard for binary floating-point numbers that Python's `float` follows.
 - **Immutable:** Cannot be changed after creation: ints, floats, strings, tuples, frozensets, frozendicts.
 - **Import system:** How `import` finds modules on `sys.path`, runs them once and caches them in `sys.modules`.
 - **Inheritance:** A class reusing and overriding another class's methods; `super()` calls the parent's version.
 - **Inline script metadata (PEP 723):** A `# /// script` comment block declaring a single file's Python version and dependencies.
-- **IEEE 754:** The international standard for binary floating-point numbers that Python's `float` follows.
 - **int:** Python's arbitrary-precision integer type.
 - **Iterable / iterator:** Anything `for` can loop over / the object that hands out items via `next()` until `StopIteration`.
 - **itertools:** Standard-library building blocks for iterators: `batched`, `pairwise`, `chain`, `product`, `islice`.
 
 ### J
-- **JIT (Just-In-Time) compiler:** Compiles hot code to machine code while running; CPython's is experimental and improved in 3.15.
 - **JAX:** A Google library for numerical computing and machine learning with automatic differentiation.
+- **JIT (Just-In-Time) compiler:** Compiles hot code to machine code while running; CPython's is experimental and improved in 3.15.
 - **jq:** A command-line JSON processor, handy with tallyho's `--json` output.
 - **JSON (JavaScript Object Notation):** A text format for data exchange: objects, arrays, strings, numbers, booleans, null.
 - **Jupyter / JupyterLab / notebook:** A browser-based environment mixing code cells, output and notes (`.ipynb` files).
@@ -3315,22 +3317,22 @@ And three habits that will compound for years: **read good code** (the standard 
 
 ### O
 - **Object:** Every value in Python: it has an identity, a type and a value; names refer to objects.
-- **OpenAI:** An AI company; it acquired Astral in 2026.
 - **OIDC (OpenID Connect):** The identity standard Trusted Publishing uses to prove a CI job's identity to PyPI.
+- **OpenAI:** An AI company; it acquired Astral in 2026.
 
 ### P
-- **Package (import package):** A folder of modules, usually with `__init__.py`.
 - **Package (distribution):** An installable project published as a wheel or sdist, such as `requests` on PyPI.
+- **Package (import package):** A folder of modules, usually with `__init__.py`.
 - **pandas:** The most widely used DataFrame library for data analysis.
 - **Parametrize:** pytest's `@pytest.mark.parametrize`, running one test once per row of inputs.
 - **pathlib / Path:** The standard-library object-oriented file path API.
 - **pdb:** Python's built-in command-line debugger.
 - **PEP (Python Enhancement Proposal):** The design document process for changes to Python.
 - **pickle:** The standard-library object serializer; unpickling untrusted data can run arbitrary code.
+- **Pillow (PIL):** The standard third-party imaging library; installed as `pillow`, imported as `PIL`.
 - **pip:** The standard package installer; run it as `python -m pip`.
 - **pip-audit:** A tool from the Python Packaging Authority that checks dependencies for known vulnerabilities.
 - **pipx:** A tool that installs Python command-line apps in isolated environments; `uv tool` does the same job.
-- **Pillow (PIL):** The standard third-party imaging library; installed as `pillow`, imported as `PIL`.
 - **Playwright:** A browser-automation library, useful for pages built by JavaScript.
 - **Plotly:** A library for interactive, web-based charts.
 - **polars:** A fast DataFrame library written in Rust with a lazy, expression-based API.
@@ -3341,28 +3343,28 @@ And three habits that will compound for years: **read good code** (the standard 
 - **Property:** A method exposed as an attribute with `@property`.
 - **Protocol:** A `typing` class describing required methods, enabling checked duck typing.
 - **py (Python install manager):** python.org's Windows installer and version launcher (`py install 3.15`, `py list`).
-- **pydantic / pydantic-core:** A popular data-validation library whose core is written in Rust.
 - **PyCharm:** JetBrains' Python IDE; one product with a free core tier and paid Pro features.
+- **pydantic / pydantic-core:** A popular data-validation library whose core is written in Rust.
 - **pyenv:** A classic tool for installing and switching between Python versions.
 - **Pylance:** Microsoft's Python language server for VS Code, built on Pyright.
 - **PyO3:** A Rust library for writing Python extension modules in Rust.
 - **PyPI (Python Package Index):** The public repository at pypi.org where packages are published.
-- **PyTorch:** The most widely used deep-learning framework, driven from Python.
-- **PyPy:** An alternative Python implementation with a JIT compiler.
 - **pyproject.toml:** The standard file describing a Python project's metadata, dependencies, build backend and tool settings.
+- **PyPy:** An alternative Python implementation with a JIT compiler.
 - **Pyright:** Microsoft's fast static type checker.
 - **pytest / pytest-cov:** The standard third-party test runner / its coverage plugin.
 - **python-dotenv:** A library that loads environment variables from a `.env` file.
-- **PyYAML (yaml):** The common YAML library; installed as `pyyaml`, imported as `yaml`.
 - **PYTHONUTF8 / UTF-8 mode:** A setting forcing UTF-8 as the default text encoding; the default from 3.15.
+- **PyTorch:** The most widely used deep-learning framework, driven from Python.
+- **PyYAML (yaml):** The common YAML library; installed as `pyyaml`, imported as `yaml`.
 
 ### R
-- **rich:** A third-party library for colorful, formatted terminal output.
 - **Raw string:** A string literal `r"..."` in which backslashes are not escapes.
 - **re / regular expression:** A pattern language for matching text; Python's module is `re`.
 - **REPL (Read-Eval-Print Loop):** The interactive Python prompt.
 - **requests:** The classic third-party HTTP client library.
 - **requires-python:** The `pyproject.toml` field declaring which Python versions a project supports.
+- **rich:** A third-party library for colorful, formatted terminal output.
 - **robots.txt:** A file where websites state which paths automated clients may access.
 - **ruff:** A fast Rust-based Python linter and formatter from Astral.
 - **Rust:** A compiled, memory-safe systems language used for many modern Python tools.
@@ -3377,12 +3379,12 @@ And three habits that will compound for years: **read good code** (the standard 
 - **Semantic versioning:** MAJOR.MINOR.PATCH numbering: breaking changes, features, fixes.
 - **Session (requests):** An object reusing connections, headers and cookies across many requests.
 - **set:** Python's built-in unordered collection of unique, hashable items with fast membership tests.
-- **Shadowing:** A local file or name hiding a module or built-in with the same name.
 - **SHA-256:** A cryptographic hash function producing a 256-bit fingerprint of data; tallyho uses it for cache keys.
+- **Shadowing:** A local file or name hiding a module or built-in with the same name.
 - **site-packages:** The folder inside an environment where installed packages live.
-- **snakeviz:** A browser-based viewer for cProfile output.
 - **Slice:** A sub-sequence `s[start:stop:step]`.
 - **Slots:** `slots=True` / `__slots__`: a fixed attribute layout that makes objects smaller and faster.
+- **snakeviz:** A browser-based viewer for cProfile output.
 - **SQLite / sqlite3:** A file-based SQL database engine / the standard-library module that talks to it.
 - **src layout:** Keeping a package under `src/` so tests import the installed package.
 - **Standard library:** The modules that ship with Python itself.
@@ -3405,8 +3407,8 @@ And three habits that will compound for years: **read good code** (the standard 
 - **TOML (Tom's Obvious Minimal Language):** A human-friendly config file format; read with `tomllib`.
 - **tomli-w:** A third-party library for writing TOML.
 - **Traceback:** The report Python prints for an unhandled exception, read bottom-up.
-- **Truthiness:** Whether a value counts as true in an `if`: empty and zero values are falsy.
 - **Trusted Publishing:** Publishing to PyPI from CI using short-lived OIDC tokens instead of stored secrets.
+- **Truthiness:** Whether a value counts as true in an `if`: empty and zero values are falsy.
 - **tuple:** Python's built-in ordered, immutable sequence.
 - **ty:** Astral's Rust-based type checker and language server (1.0 in December 2026).
 - **Type checker:** A tool that verifies type hints without running the code (mypy, Pyright, ty).
@@ -3419,8 +3421,8 @@ And three habits that will compound for years: **read good code** (the standard 
 - **unicodedata:** Standard-library module for Unicode character properties and normalization (NFKD).
 - **UTF-8:** The dominant Unicode encoding; Python 3.15's default for text files.
 - **uv:** Astral's Rust-based tool for Python versions, virtual environments, dependencies, tools and packaging.
-- **uv.lock:** uv's cross-platform lock file of exact dependency versions and hashes.
 - **uv_build:** uv's own build backend for pure-Python packages.
+- **uv.lock:** uv's cross-platform lock file of exact dependency versions and hashes.
 - **uvx:** Shorthand for `uv tool run`: run a tool in a temporary environment.
 
 ### V
@@ -3431,8 +3433,8 @@ And three habits that will compound for years: **read good code** (the standard 
 ### W
 - **Walrus operator:** `:=`, assignment inside an expression.
 - **Web scraping:** Extracting data from web pages programmatically; check terms of service and robots.txt first.
-- **winget:** Windows' command-line package manager.
 - **Wheel:** The `.whl` installable package format; `py3-none-any` means pure Python for any platform.
+- **winget:** Windows' command-line package manager.
 - **with statement:** Syntax that uses a context manager to guarantee cleanup.
 
 ### Y
