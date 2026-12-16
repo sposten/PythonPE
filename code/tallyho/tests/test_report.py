@@ -40,3 +40,8 @@ def test_round_trip_through_dict(sample_log: Path) -> None:
 def test_render_mentions_the_outage(sample_log: Path) -> None:
     text = render_text(load(sample_log))
     assert "peaked at 15:00 UTC" in text
+def test_errors_by_hour_normalizes_to_utc() -> None:
+    line = '192.0.2.7 - - [01/Dec/2026:10:00:00 -0500] "GET /boom HTTP/1.1" 500 0 "-" "test"'
+    s = summarize(iter_records([line]))
+    assert s.errors_by_hour == {15: 1}
+    assert "peaked at 15:00 UTC" in render_text(s)
