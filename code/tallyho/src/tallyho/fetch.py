@@ -26,5 +26,7 @@ def fetch_text(url: str, timeout: float = 10.0) -> str:
         resp.raise_for_status()
     except requests.RequestException as e:
         raise FetchError(f"could not fetch {url}: {e}") from e
-    resp.encoding = resp.encoding or "utf-8"
+    # requests defaults text/* without a charset to ISO-8859-1 (RFC 2616); prefer UTF-8
+    if "charset" not in resp.headers.get("content-type", "").lower():
+        resp.encoding = "utf-8"
     return resp.text
