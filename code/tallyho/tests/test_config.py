@@ -25,6 +25,7 @@ def test_reads_settings(tmp_path: Path) -> None:
     ("text", "message"),
     [
         ("[tallyho]\ntop = 0\n", "must be a whole number"),
+        ("[tallyho]\ntop = true\n", "must be a whole number"),
         ("[tallyho]\ntopp = 3\n", "unknown setting"),
         ("[tallyho\n", "not valid TOML"),
     ],

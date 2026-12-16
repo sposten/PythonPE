@@ -55,7 +55,7 @@ def load_config(path: Path | None) -> Config:
         raise ConfigError(f"unknown setting(s) in {path}: {', '.join(sorted(unknown))}")
     defaults = Config()
     top = section.get("top", defaults.top)
-    if not isinstance(top, int) or top < 1:
+    if isinstance(top, bool) or not isinstance(top, int) or top < 1:
         raise ConfigError(f"'top' must be a whole number >= 1, got {top!r}")
     return Config(
         top=top,

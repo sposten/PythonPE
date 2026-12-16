@@ -63,7 +63,13 @@ def main(argv: Sequence[str] | None = None) -> int:
     except ConfigError as e:
         log.error("%s", e)
         return 2
-    top = args.top or cfg.top
+    if args.top is not None:
+        if args.top < 1:
+            log.error("--top must be a whole number >= 1, got %r", args.top)
+            return 2
+        top = args.top
+    else:
+        top = cfg.top
     use_cache = cfg.cache and not args.no_cache
     results: dict[str, Summary] = {}
     status = 0
