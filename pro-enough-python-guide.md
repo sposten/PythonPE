@@ -3611,7 +3611,7 @@ def test_stdin(no_user_config, monkeypatch, capsys):
 ```
 Coverage then lists only line 39 as missing in `cli.py`.
 
-**§25.** `src/tallyho/report.py:65: error: Unsupported operand types for + ("int" and "str")  [operator]`, found without running any test.
+**§25.** `src/tallyho/report.py:66: error: Unsupported operand types for + ("int" and "str")  [operator]`, found without running any test.
 
 **§26.** Add `min_status: int = 0` to `Config`, add `"min_status"` to the known-keys set, validate it is an `int`, and in `summarize()` skip records with `rec.status < min_status`. The test row `("[tallyho]\nmin_status = \"high\"\n", "min_status")` expects a `ConfigError` mentioning the setting.
 
