@@ -36,6 +36,17 @@ def parse_when(text: str) -> datetime:
     tallyho's run time. Slicing a fixed-width string is several times faster.
     """
     try:
+        if (
+            len(text) != 26
+            or text[2] != "/"
+            or text[6] != "/"
+            or text[11] != ":"
+            or text[14] != ":"
+            or text[17] != ":"
+            or text[20] != " "
+            or text[21] not in ("+", "-")
+        ):
+            raise ValueError("unexpected timestamp layout")
         sign = -1 if text[21] == "-" else 1
         offset = timedelta(hours=int(text[22:24]), minutes=int(text[24:26]))
         return datetime(

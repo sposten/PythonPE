@@ -26,6 +26,8 @@ def test_parses_a_good_line() -> None:
         "garbage",
         '192.0.2.7 - - [not a date] "GET / HTTP/1.1" 200 1',
         '192.0.2.7 - - [01/Dec/2026:09:14:02 +0000] "GET / HTTP/1.1" OK 1',
+        '192.0.2.7 - - [01/Dec/2026:09:14:02 X0000] "GET / HTTP/1.1" 200 1',
+        '192.0.2.7 - - [01/Dec/2026:09:14:02 +0000extra] "GET / HTTP/1.1" 200 1',
     ],
 )
 def test_rejects_junk(line: str) -> None:
