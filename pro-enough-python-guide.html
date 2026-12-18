@@ -3505,17 +3505,20 @@ ZeroDivisionError: division by zero
 </tbody>
 </table>
 <h2 class="part-header" id="appendix-b-the-pro-enough-glossary">Appendix B: The "Pro Enough" Glossary</h2>
-<h3 id="a">A</h3>
+<h3 id="symbols">Symbols</h3>
 <ul>
 <li><strong><code>__init__</code>:</strong> The method that sets up a new object of a class; <code>self</code> is the object being created.</li>
 <li><strong><code>__init__.py</code>:</strong> The file that marks a folder as a regular package and runs when the package is first imported.</li>
 <li><strong><code>__main__</code> / <code>__name__</code>:</strong> Every module's <code>__name__</code> is its import name, or <code>"__main__"</code> when run directly; <code>__main__.py</code> lets <code>python -m package</code> work.</li>
+</ul>
+<h3 id="a">A</h3>
+<ul>
 <li><strong>API (Application Programming Interface):</strong> The functions, classes or HTTP endpoints a library or service offers to other code.</li>
 <li><strong>argparse:</strong> The standard-library module for command-line arguments, options and <code>--help</code>.</li>
-<li><strong>asyncio:</strong> The standard-library framework for concurrent I/O with <code>async def</code> and <code>await</code> on a single thread.</li>
 <li><strong>ast.literal_eval:</strong> Safely evaluates a string containing only Python literals (numbers, strings, lists, dicts...), never code.</li>
-<li><strong>Atomic write:</strong> Writing to a temporary file then renaming it over the original, so readers never see a half-written file.</li>
 <li><strong>Astral:</strong> The company behind uv, ruff and ty, acquired by OpenAI in 2026; the tools remain open source.</li>
+<li><strong>asyncio:</strong> The standard-library framework for concurrent I/O with <code>async def</code> and <code>await</code> on a single thread.</li>
+<li><strong>Atomic write:</strong> Writing to a temporary file then renaming it over the original, so readers never see a half-written file.</li>
 <li><strong>Attribute:</strong> A named value attached to an object, accessed with a dot: <code>acct.balance</code>.</li>
 </ul>
 <h3 id="b">B</h3>
@@ -3543,11 +3546,11 @@ ZeroDivisionError: division by zero
 <li><strong>Copy-on-Write (CoW):</strong> pandas 3.0's always-on behavior where derived DataFrames act as independent copies.</li>
 <li><strong>Counter:</strong> A <code>collections</code> dict subclass for counting things, with <code>most_common()</code>.</li>
 <li><strong>Coverage:</strong> The share of code lines executed by tests; measured with pytest-cov / coverage.py.</li>
-<li><strong>cProfile:</strong> The standard-library deterministic profiler that times every function call.</li>
-<li><strong>cron:</strong> The classic Unix scheduler for running commands at set times.</li>
-<li><strong>CPython:</strong> The reference implementation of Python, written in C, from python.org.</li>
-<li><strong>CSV (Comma-Separated Values):</strong> A plain-text table format; read with the <code>csv</code> module.</li>
 <li><strong>cp1252 (Windows-1252):</strong> A legacy Western-European text encoding common in old Windows files and exports.</li>
+<li><strong>cProfile:</strong> The standard-library deterministic profiler that times every function call.</li>
+<li><strong>CPython:</strong> The reference implementation of Python, written in C, from python.org.</li>
+<li><strong>cron:</strong> The classic Unix scheduler for running commands at set times.</li>
+<li><strong>CSV (Comma-Separated Values):</strong> A plain-text table format; read with the <code>csv</code> module.</li>
 <li><strong>CUDA:</strong> NVIDIA's platform for running computations on GPUs, used under the hood by ML libraries.</li>
 <li><strong>CWI (Centrum Wiskunde &amp; Informatica):</strong> The Dutch research institute where Guido van Rossum created Python.</li>
 <li><strong>Cython:</strong> A language and compiler for writing C extensions for Python with Python-like syntax.</li>
@@ -3563,8 +3566,8 @@ ZeroDivisionError: division by zero
 <li><strong>Dependency group:</strong> A named set of extra dependencies in <code>pyproject.toml</code>, such as <code>dev</code>, not installed for end users.</li>
 <li><strong>deque:</strong> A <code>collections</code> double-ended queue; with <code>maxlen</code> it keeps only the latest items.</li>
 <li><strong>dict:</strong> Python's built-in key-to-value mapping; insertion-ordered and fast to look up.</li>
-<li><strong>Docstring:</strong> A string literal right after a <code>def</code> or <code>class</code> that documents it; shown by <code>help()</code>.</li>
 <li><strong>Docker / container:</strong> A packaged, isolated runtime environment for shipping an application with its dependencies.</li>
+<li><strong>Docstring:</strong> A string literal right after a <code>def</code> or <code>class</code> that documents it; shown by <code>help()</code>.</li>
 <li><strong>Duck typing:</strong> Using an object by what it can do (its methods) rather than its declared class.</li>
 <li><strong>Dunder method:</strong> A "double underscore" method like <code>__repr__</code> or <code>__len__</code> that hooks into Python syntax.</li>
 <li><strong>Dynamic typing:</strong> Types belong to objects, not names; a name can refer to any type over time.</li>
@@ -3584,7 +3587,6 @@ ZeroDivisionError: division by zero
 </ul>
 <h3 id="f">F</h3>
 <ul>
-<li><strong>f-string:</strong> A string literal prefixed with <code>f</code> that evaluates <code>{expressions}</code> and applies format specs.</li>
 <li><strong>FastAPI / Django / Flask:</strong> Popular Python web frameworks.</li>
 <li><strong>Fixture:</strong> In pytest, a function that provides setup (and teardown) to tests that name it as a parameter.</li>
 <li><strong>float:</strong> A 64-bit IEEE 754 binary floating-point number; not exact for decimals like 0.1.</li>
@@ -3594,6 +3596,7 @@ ZeroDivisionError: division by zero
 <li><strong>Free-threaded build:</strong> An optional CPython build without the GIL (<code>python3.15t</code>), officially supported since 3.14.</li>
 <li><strong>frozendict:</strong> An immutable, hashable dict built into Python 3.15.</li>
 <li><strong>frozenset:</strong> An immutable, hashable set.</li>
+<li><strong>f-string:</strong> A string literal prefixed with <code>f</code> that evaluates <code>{expressions}</code> and applies format specs.</li>
 <li><strong>functools:</strong> Standard-library tools for functions: <code>cache</code>, <code>lru_cache</code>, <code>partial</code>, <code>reduce</code>, <code>wraps</code>.</li>
 </ul>
 <h3 id="g">G</h3>
@@ -3609,27 +3612,27 @@ ZeroDivisionError: division by zero
 <li><strong>hashlib:</strong> Standard-library cryptographic hashes such as SHA-256.</li>
 <li><strong>Hatchling:</strong> A popular build backend for Python packages.</li>
 <li><strong>Homebrew:</strong> A package manager for macOS and Linux (<code>brew</code>).</li>
-<li><strong>HTTP/2:</strong> A newer, more efficient version of the HTTP protocol; supported by httpx.</li>
 <li><strong>HTTP (Hypertext Transfer Protocol):</strong> The request/response protocol of the web; status codes like 200, 404 and 500.</li>
+<li><strong>HTTP/2:</strong> A newer, more efficient version of the HTTP protocol; supported by httpx.</li>
 <li><strong>http.server:</strong> A standard-library basic web server; <code>python -m http.server</code> serves the current folder.</li>
 <li><strong>httpx:</strong> A third-party HTTP client with a requests-like API plus async and HTTP/2.</li>
 </ul>
 <h3 id="i">I</h3>
 <ul>
 <li><strong>IDE (Integrated Development Environment):</strong> An editor with debugging, refactoring and project tools, such as PyCharm.</li>
+<li><strong>IEEE 754:</strong> The international standard for binary floating-point numbers that Python's <code>float</code> follows.</li>
 <li><strong>Immutable:</strong> Cannot be changed after creation: ints, floats, strings, tuples, frozensets, frozendicts.</li>
 <li><strong>Import system:</strong> How <code>import</code> finds modules on <code>sys.path</code>, runs them once and caches them in <code>sys.modules</code>.</li>
 <li><strong>Inheritance:</strong> A class reusing and overriding another class's methods; <code>super()</code> calls the parent's version.</li>
 <li><strong>Inline script metadata (PEP 723):</strong> A <code># /// script</code> comment block declaring a single file's Python version and dependencies.</li>
-<li><strong>IEEE 754:</strong> The international standard for binary floating-point numbers that Python's <code>float</code> follows.</li>
 <li><strong>int:</strong> Python's arbitrary-precision integer type.</li>
 <li><strong>Iterable / iterator:</strong> Anything <code>for</code> can loop over / the object that hands out items via <code>next()</code> until <code>StopIteration</code>.</li>
 <li><strong>itertools:</strong> Standard-library building blocks for iterators: <code>batched</code>, <code>pairwise</code>, <code>chain</code>, <code>product</code>, <code>islice</code>.</li>
 </ul>
 <h3 id="j">J</h3>
 <ul>
-<li><strong>JIT (Just-In-Time) compiler:</strong> Compiles hot code to machine code while running; CPython's is experimental and improved in 3.15.</li>
 <li><strong>JAX:</strong> A Google library for numerical computing and machine learning with automatic differentiation.</li>
+<li><strong>JIT (Just-In-Time) compiler:</strong> Compiles hot code to machine code while running; CPython's is experimental and improved in 3.15.</li>
 <li><strong>jq:</strong> A command-line JSON processor, handy with tallyho's <code>--json</code> output.</li>
 <li><strong>JSON (JavaScript Object Notation):</strong> A text format for data exchange: objects, arrays, strings, numbers, booleans, null.</li>
 <li><strong>Jupyter / JupyterLab / notebook:</strong> A browser-based environment mixing code cells, output and notes (<code>.ipynb</code> files).</li>
@@ -3674,23 +3677,23 @@ ZeroDivisionError: division by zero
 <h3 id="o">O</h3>
 <ul>
 <li><strong>Object:</strong> Every value in Python: it has an identity, a type and a value; names refer to objects.</li>
-<li><strong>OpenAI:</strong> An AI company; it acquired Astral in 2026.</li>
 <li><strong>OIDC (OpenID Connect):</strong> The identity standard Trusted Publishing uses to prove a CI job's identity to PyPI.</li>
+<li><strong>OpenAI:</strong> An AI company; it acquired Astral in 2026.</li>
 </ul>
 <h3 id="p">P</h3>
 <ul>
-<li><strong>Package (import package):</strong> A folder of modules, usually with <code>__init__.py</code>.</li>
 <li><strong>Package (distribution):</strong> An installable project published as a wheel or sdist, such as <code>requests</code> on PyPI.</li>
+<li><strong>Package (import package):</strong> A folder of modules, usually with <code>__init__.py</code>.</li>
 <li><strong>pandas:</strong> The most widely used DataFrame library for data analysis.</li>
 <li><strong>Parametrize:</strong> pytest's <code>@pytest.mark.parametrize</code>, running one test once per row of inputs.</li>
 <li><strong>pathlib / Path:</strong> The standard-library object-oriented file path API.</li>
 <li><strong>pdb:</strong> Python's built-in command-line debugger.</li>
 <li><strong>PEP (Python Enhancement Proposal):</strong> The design document process for changes to Python.</li>
 <li><strong>pickle:</strong> The standard-library object serializer; unpickling untrusted data can run arbitrary code.</li>
+<li><strong>Pillow (PIL):</strong> The standard third-party imaging library; installed as <code>pillow</code>, imported as <code>PIL</code>.</li>
 <li><strong>pip:</strong> The standard package installer; run it as <code>python -m pip</code>.</li>
 <li><strong>pip-audit:</strong> A tool from the Python Packaging Authority that checks dependencies for known vulnerabilities.</li>
 <li><strong>pipx:</strong> A tool that installs Python command-line apps in isolated environments; <code>uv tool</code> does the same job.</li>
-<li><strong>Pillow (PIL):</strong> The standard third-party imaging library; installed as <code>pillow</code>, imported as <code>PIL</code>.</li>
 <li><strong>Playwright:</strong> A browser-automation library, useful for pages built by JavaScript.</li>
 <li><strong>Plotly:</strong> A library for interactive, web-based charts.</li>
 <li><strong>polars:</strong> A fast DataFrame library written in Rust with a lazy, expression-based API.</li>
@@ -3701,29 +3704,29 @@ ZeroDivisionError: division by zero
 <li><strong>Property:</strong> A method exposed as an attribute with <code>@property</code>.</li>
 <li><strong>Protocol:</strong> A <code>typing</code> class describing required methods, enabling checked duck typing.</li>
 <li><strong>py (Python install manager):</strong> python.org's Windows installer and version launcher (<code>py install 3.15</code>, <code>py list</code>).</li>
-<li><strong>pydantic / pydantic-core:</strong> A popular data-validation library whose core is written in Rust.</li>
 <li><strong>PyCharm:</strong> JetBrains' Python IDE; one product with a free core tier and paid Pro features.</li>
+<li><strong>pydantic / pydantic-core:</strong> A popular data-validation library whose core is written in Rust.</li>
 <li><strong>pyenv:</strong> A classic tool for installing and switching between Python versions.</li>
 <li><strong>Pylance:</strong> Microsoft's Python language server for VS Code, built on Pyright.</li>
 <li><strong>PyO3:</strong> A Rust library for writing Python extension modules in Rust.</li>
 <li><strong>PyPI (Python Package Index):</strong> The public repository at pypi.org where packages are published.</li>
-<li><strong>PyTorch:</strong> The most widely used deep-learning framework, driven from Python.</li>
-<li><strong>PyPy:</strong> An alternative Python implementation with a JIT compiler.</li>
 <li><strong>pyproject.toml:</strong> The standard file describing a Python project's metadata, dependencies, build backend and tool settings.</li>
+<li><strong>PyPy:</strong> An alternative Python implementation with a JIT compiler.</li>
 <li><strong>Pyright:</strong> Microsoft's fast static type checker.</li>
 <li><strong>pytest / pytest-cov:</strong> The standard third-party test runner / its coverage plugin.</li>
 <li><strong>python-dotenv:</strong> A library that loads environment variables from a <code>.env</code> file.</li>
-<li><strong>PyYAML (yaml):</strong> The common YAML library; installed as <code>pyyaml</code>, imported as <code>yaml</code>.</li>
 <li><strong>PYTHONUTF8 / UTF-8 mode:</strong> A setting forcing UTF-8 as the default text encoding; the default from 3.15.</li>
+<li><strong>PyTorch:</strong> The most widely used deep-learning framework, driven from Python.</li>
+<li><strong>PyYAML (yaml):</strong> The common YAML library; installed as <code>pyyaml</code>, imported as <code>yaml</code>.</li>
 </ul>
 <h3 id="r">R</h3>
 <ul>
-<li><strong>rich:</strong> A third-party library for colorful, formatted terminal output.</li>
 <li><strong>Raw string:</strong> A string literal <code>r"..."</code> in which backslashes are not escapes.</li>
 <li><strong>re / regular expression:</strong> A pattern language for matching text; Python's module is <code>re</code>.</li>
 <li><strong>REPL (Read-Eval-Print Loop):</strong> The interactive Python prompt.</li>
 <li><strong>requests:</strong> The classic third-party HTTP client library.</li>
 <li><strong>requires-python:</strong> The <code>pyproject.toml</code> field declaring which Python versions a project supports.</li>
+<li><strong>rich:</strong> A third-party library for colorful, formatted terminal output.</li>
 <li><strong>robots.txt:</strong> A file where websites state which paths automated clients may access.</li>
 <li><strong>ruff:</strong> A fast Rust-based Python linter and formatter from Astral.</li>
 <li><strong>Rust:</strong> A compiled, memory-safe systems language used for many modern Python tools.</li>
@@ -3739,12 +3742,12 @@ ZeroDivisionError: division by zero
 <li><strong>Semantic versioning:</strong> MAJOR.MINOR.PATCH numbering: breaking changes, features, fixes.</li>
 <li><strong>Session (requests):</strong> An object reusing connections, headers and cookies across many requests.</li>
 <li><strong>set:</strong> Python's built-in unordered collection of unique, hashable items with fast membership tests.</li>
-<li><strong>Shadowing:</strong> A local file or name hiding a module or built-in with the same name.</li>
 <li><strong>SHA-256:</strong> A cryptographic hash function producing a 256-bit fingerprint of data; tallyho uses it for cache keys.</li>
+<li><strong>Shadowing:</strong> A local file or name hiding a module or built-in with the same name.</li>
 <li><strong>site-packages:</strong> The folder inside an environment where installed packages live.</li>
-<li><strong>snakeviz:</strong> A browser-based viewer for cProfile output.</li>
 <li><strong>Slice:</strong> A sub-sequence <code>s[start:stop:step]</code>.</li>
 <li><strong>Slots:</strong> <code>slots=True</code> / <code>__slots__</code>: a fixed attribute layout that makes objects smaller and faster.</li>
+<li><strong>snakeviz:</strong> A browser-based viewer for cProfile output.</li>
 <li><strong>SQLite / sqlite3:</strong> A file-based SQL database engine / the standard-library module that talks to it.</li>
 <li><strong>src layout:</strong> Keeping a package under <code>src/</code> so tests import the installed package.</li>
 <li><strong>Standard library:</strong> The modules that ship with Python itself.</li>
@@ -3768,8 +3771,8 @@ ZeroDivisionError: division by zero
 <li><strong>TOML (Tom's Obvious Minimal Language):</strong> A human-friendly config file format; read with <code>tomllib</code>.</li>
 <li><strong>tomli-w:</strong> A third-party library for writing TOML.</li>
 <li><strong>Traceback:</strong> The report Python prints for an unhandled exception, read bottom-up.</li>
-<li><strong>Truthiness:</strong> Whether a value counts as true in an <code>if</code>: empty and zero values are falsy.</li>
 <li><strong>Trusted Publishing:</strong> Publishing to PyPI from CI using short-lived OIDC tokens instead of stored secrets.</li>
+<li><strong>Truthiness:</strong> Whether a value counts as true in an <code>if</code>: empty and zero values are falsy.</li>
 <li><strong>tuple:</strong> Python's built-in ordered, immutable sequence.</li>
 <li><strong>ty:</strong> Astral's Rust-based type checker and language server (1.0 in December 2026).</li>
 <li><strong>Type checker:</strong> A tool that verifies type hints without running the code (mypy, Pyright, ty).</li>
@@ -3783,8 +3786,8 @@ ZeroDivisionError: division by zero
 <li><strong>unicodedata:</strong> Standard-library module for Unicode character properties and normalization (NFKD).</li>
 <li><strong>UTF-8:</strong> The dominant Unicode encoding; Python 3.15's default for text files.</li>
 <li><strong>uv:</strong> Astral's Rust-based tool for Python versions, virtual environments, dependencies, tools and packaging.</li>
-<li><strong>uv.lock:</strong> uv's cross-platform lock file of exact dependency versions and hashes.</li>
 <li><strong>uv_build:</strong> uv's own build backend for pure-Python packages.</li>
+<li><strong>uv.lock:</strong> uv's cross-platform lock file of exact dependency versions and hashes.</li>
 <li><strong>uvx:</strong> Shorthand for <code>uv tool run</code>: run a tool in a temporary environment.</li>
 </ul>
 <h3 id="v">V</h3>
@@ -3797,8 +3800,8 @@ ZeroDivisionError: division by zero
 <ul>
 <li><strong>Walrus operator:</strong> <code>:=</code>, assignment inside an expression.</li>
 <li><strong>Web scraping:</strong> Extracting data from web pages programmatically; check terms of service and robots.txt first.</li>
-<li><strong>winget:</strong> Windows' command-line package manager.</li>
 <li><strong>Wheel:</strong> The <code>.whl</code> installable package format; <code>py3-none-any</code> means pure Python for any platform.</li>
+<li><strong>winget:</strong> Windows' command-line package manager.</li>
 <li><strong>with statement:</strong> Syntax that uses a context manager to guarantee cleanup.</li>
 </ul>
 <h3 id="y">Y</h3>
@@ -3947,7 +3950,7 @@ def test_clamp_bad_range():
     assert json.loads(capsys.readouterr().out)["-"]["requests"] == 1
 </code></pre>
 <p>Coverage then lists only line 39 as missing in <code>cli.py</code>.</p>
-<p><strong>§25.</strong> <code>src/tallyho/report.py:65: error: Unsupported operand types for + ("int" and "str")  [operator]</code>, found without running any test.</p>
+<p><strong>§25.</strong> <code>src/tallyho/report.py:66: error: Unsupported operand types for + ("int" and "str")  [operator]</code>, found without running any test.</p>
 <p><strong>§26.</strong> Add <code>min_status: int = 0</code> to <code>Config</code>, add <code>"min_status"</code> to the known-keys set, validate it is an <code>int</code>, and in <code>summarize()</code> skip records with <code>rec.status &lt; min_status</code>. The test row <code>("[tallyho]\nmin_status = \"high\"\n", "min_status")</code> expects a <code>ConfigError</code> mentioning the setting.</p>
 <p><strong>§27.</strong> The first run logs <code>cache miss</code>, the second <code>cache hit</code>. After the <code>-n 3</code> run there are two rows: <code>top</code> is part of the key, so different settings produce a different cache entry.</p>
 <p><strong>§28.</strong></p>
