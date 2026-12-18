@@ -3,6 +3,7 @@
 from collections import Counter
 from collections.abc import Iterable
 from dataclasses import asdict, dataclass, field
+from datetime import UTC
 from fnmatch import fnmatch
 from typing import Any
 
@@ -68,7 +69,7 @@ def summarize(
         paths[rec.path] += 1
         ips[rec.ip] += 1
         if rec.status >= 500:
-            errors[rec.when.hour] += 1
+            errors[rec.when.astimezone(UTC).hour] += 1
     summary.statuses = dict(sorted(statuses.items()))
     summary.top_paths = paths.most_common(top)
     summary.top_ips = ips.most_common(top)
